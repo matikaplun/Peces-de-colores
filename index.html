@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.10/lib/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.10/lib/addons/p5.sound.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <meta charset="utf-8" />
+
+  </head>
+  <body>
+    <main>
+      <div class="controls-panel">
+        <div class="slider-container">
+          <label for="fish-size">Tamaño de los peces</label>
+          <input type="range" id="fish-size" min="20" max="120" value="60">
+          <div class="value-display" id="fish-size-value">60</div>
+        </div>
+        <div class="slider-container">
+          <label for="fish-count">Cantidad de peces</label>
+          <input type="range" id="fish-count" min="1" max="10" value="3">
+          <div class="value-display" id="fish-count-value">3</div>
+        </div>
+        <div class="slider-container">
+          <label for="wave-amplitude">Amplitud de ondas</label>
+          <input type="range" id="wave-amplitude" min="1" max="10" value="5">
+          <div class="value-display" id="wave-amplitude-value">5</div>
+        </div>
+        <div class="slider-container">
+          <label for="decoration-count">Cantidad de decoraciones</label>
+          <input type="range" id="decoration-count" min="5" max="50" value="15">
+          <div class="value-display" id="decoration-count-value">15</div>
+        </div>
+      </div>
+    </main>
+    <script src="sketch.js"></script>
+  </body>
+</html>
